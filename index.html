@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Label Printer</title>
+<meta name="description" content="Privacy policy for the Label Printer Android application by TeamCoolApps.">
+<style>
+  :root {
+    --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #64748b;
+    --primary: #2563eb; --primary-soft: #dbeafe; --border: #e2e8f0;
+    --positive: #15803d; --positive-bg: #dcfce7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a; --surface: #1e293b; --text: #e2e8f0; --muted: #94a3b8;
+      --primary: #93c5fd; --primary-soft: #1e3a8a; --border: #334155;
+      --positive: #4ade80; --positive-bg: #14532d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 96px; }
+  header { border-radius: 16px; padding: 32px 28px; margin-bottom: 24px;
+    background: linear-gradient(135deg, #ea580c 0%, #2563eb 55%, #1e3a8a 100%); color: #fff; }
+  header h1 { margin: 0 0 6px; font-size: 28px; font-weight: 700; letter-spacing: -0.01em; }
+  header p { margin: 0; opacity: 0.92; font-size: 15px; }
+  .card { background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px 26px; margin: 14px 0; }
+  h2 { font-size: 19px; font-weight: 600; margin: 0 0 12px; letter-spacing: -0.005em; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 22px; } li { margin-bottom: 6px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 600; color: var(--muted); background: var(--primary-soft); }
+  tr:last-child td { border-bottom: none; }
+  code { background: var(--primary-soft); padding: 1px 6px; border-radius: 4px;
+    font-size: 13px; font-family: "SFMono-Regular", Consolas, Menlo, monospace; }
+  a { color: var(--primary); text-decoration: none; } a:hover { text-decoration: underline; }
+  .badge { display: inline-block; background: var(--positive-bg); color: var(--positive);
+    font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 20px; }
+  footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 13px; }
+  @media (max-width: 480px) {
+    .wrap { padding: 24px 16px 64px; }
+    header { padding: 24px 20px; } header h1 { font-size: 24px; }
+    .card { padding: 18px 20px; } h2 { font-size: 17px; }
+    table { font-size: 13px; } th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p>Label Printer &middot; last updated <time datetime="2026-12-30">December 30, 2026</time></p>
+</header>
+
+<section class="card">
+  <h2>1. Summary</h2>
+  <p>Label Printer (&ldquo;the app&rdquo;, package <code>com.labelprinter</code>) is a tool published by <strong>TeamCoolApps</strong> to design labels and print them on label, receipt and office printers over USB, your network, Bluetooth or Wi-Fi Direct. It can also print automatically from files, servers, databases or other systems that <strong>you</strong> set up.</p>
+  <ul>
+    <li><strong>No account, no cloud, no server of ours.</strong> Your labels, printers, history and settings stay on your device.</li>
+    <li>Data leaves the device only to the printers, servers, folders and backups that <strong>you</strong> configure, and to files you choose to share.</li>
+    <li>There is <strong>no advertising, analytics, crash-reporting or tracking SDK</strong> in the app.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>2. Data we collect</h2>
+  <p>We, the developer, <strong>collect nothing</strong>. We receive no names, email addresses, phone numbers, locations, device identifiers, usage statistics, label contents or print records. The app has no connection to any server run by us.</p>
+</section>
+
+<section class="card">
+  <h2>3. Data stored on your device</h2>
+  <table>
+    <thead><tr><th>Item</th><th>Why</th><th>Sent off device?</th></tr></thead>
+    <tbody>
+      <tr><td>Labels, templates, groups, versions, pictures you add (picked with Android&rsquo;s photo picker)</td><td>Your label designs</td><td><span class="badge">Only to your printers and your backups</span></td></tr>
+      <tr><td>Printers, rolls, profiles, print queue, history and statistics, counters</td><td>Printing and keeping track of what was printed</td><td><span class="badge">Only to your backups</span></td></tr>
+      <tr><td>Data files and records you import or that your automations read (CSV, text, JSON, XML, Excel, database rows)</td><td>Filling the variables of a label</td><td><span class="badge">Only where your automation sends results</span></td></tr>
+      <tr><td>Saved connections: addresses, user names, passwords, keys and tokens for your folders, servers, APIs and databases</td><td>Reaching the systems you chose</td><td><span class="badge">Only to that system</span> &mdash; passwords are encrypted with a key held in the Android Keystore and are <strong>never</strong> written into backups</td></tr>
+      <tr><td>The app&rsquo;s own local HTTPS server certificate and the keys of systems allowed to send orders</td><td>Receiving print orders from your own systems on your network</td><td><span class="badge">Never</span></td></tr>
+      <tr><td>Admin PIN (stored only as a salted hash) and recovery code</td><td>Locking settings and kiosk mode</td><td><span class="badge">Never</span></td></tr>
+      <tr><td>A local diagnostic log</td><td>Fixing problems without remote reporting</td><td><span class="badge">Never, unless you share it</span></td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Android&rsquo;s own cloud backup and device transfer are switched off for this app. Backups made by the app go only where you choose (the device, a memory card or one of your servers) and can be protected with a password. Diagnostic files and exports leave the device only when you create and share them.</p>
+</section>
+
+<section class="card">
+  <h2>4. Permissions used</h2>
+  <table>
+    <thead><tr><th>Permission</th><th>Reason</th><th>When asked</th></tr></thead>
+    <tbody>
+      <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_NETWORK_STATE</code>, <code>CHANGE_WIFI_STATE</code></td><td>Talking to network printers and to the folders, servers, APIs and databases you set up; joining a printer&rsquo;s Wi-Fi when you ask</td><td>Auto-granted (normal permissions)</td></tr>
+      <tr><td><code>ACCESS_LOCAL_NETWORK</code></td><td>Finding and reaching printers and servers on your local network (Android 17 and later)</td><td>When you first look for a network printer</td></tr>
+      <tr><td><code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code> (older Android: <code>BLUETOOTH</code>, <code>BLUETOOTH_ADMIN</code>)</td><td>Finding and printing on Bluetooth printers. Never used to determine location</td><td>When you add a Bluetooth printer</td></tr>
+      <tr><td><code>NEARBY_WIFI_DEVICES</code></td><td>Wi-Fi Direct printers (Android 13 and later). Never used to determine location</td><td>When you add a Wi-Fi Direct printer</td></tr>
+      <tr><td><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code> (Android 12 and older only)</td><td>Android requires them on these versions to search for Bluetooth and Wi-Fi Direct printers. The app never reads or stores your location</td><td>When you search for such a printer</td></tr>
+      <tr><td>USB (per device)</td><td>A printer plugged into the device</td><td>Android asks for each printer</td></tr>
+      <tr><td><code>CAMERA</code></td><td>Scanning a barcode to fill a label or start a print, and checking that a printed code can be read. Frames are processed on the device and discarded</td><td>When you first scan</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Showing print progress, automations that need attention and backup results</td><td>Android asks once</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>WAKE_LOCK</code></td><td>Finishing a print job with the screen off, and running the automations you switched on</td><td>Auto-granted</td></tr>
+      <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code></td><td>Resuming your automations and backups after a restart, and running them at the times you set</td><td>Exact times: you allow them in Android settings</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>Feedback after a scan</td><td>Auto-granted</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">The app requests no contacts, microphone, phone, SMS or broad file-access permission. Files are opened only through Android&rsquo;s own file and photo pickers or when another app shares them with Label Printer.</p>
+</section>
+
+<section class="card">
+  <h2>5. Network activity and third parties</h2>
+  <p><strong>Printers.</strong> Print jobs go only to the printer you chose, over your network, Bluetooth, Wi-Fi Direct or USB, or through Android&rsquo;s own print system.</p>
+  <p><strong>Your folders, servers, APIs and databases.</strong> When you set up an automation or a backup to a shared folder (SMB), SFTP, FTP, a web API or a database, the app connects to <strong>that address only</strong>, with the credentials you gave it, and sends it only what the automation asks for (for example a print result). Encrypted connections are required by default; a certificate that no known authority signed is accepted only after you compare and approve it.</p>
+  <p><strong>The app&rsquo;s own server.</strong> If you switch it on, the app runs an HTTPS server on your device so that your own systems on your network can send print orders. Only systems that you authorised with a key are accepted.</p>
+  <p>There is <strong>no advertising, analytics, crash-reporting, social or attribution SDK</strong>, and no automatic upload of any kind.</p>
+</section>
+
+<section class="card">
+  <h2>6. Children&rsquo;s privacy</h2>
+  <p>The app is a work tool for designing and printing labels and is not directed at children under 13. We do not knowingly collect personal information from children &mdash; or from anyone.</p>
+</section>
+
+<section class="card">
+  <h2>7. Data retention and deletion</h2>
+  <p>All data stays on your device until you delete it in the app, the app removes old print history after the period you set, you clear its storage in <em>Android Settings &rarr; Apps &rarr; Label Printer &rarr; Storage &rarr; Clear storage</em>, or you uninstall it. Backups you made and data your automations sent to your own systems stay there until you delete them. There is no copy anywhere else.</p>
+</section>
+
+<section class="card">
+  <h2>8. Security</h2>
+  <p>App data is held in the app&rsquo;s private storage, protected by Android&rsquo;s application sandboxing. Passwords of connections are encrypted with a key in the Android Keystore, the admin PIN is stored only as a salted hash, and backups can be encrypted with a password of your choice. Text from outside sources is escaped before it goes into printer commands. The app is distributed through the Google Play Store, which verifies the developer signing key on every update.</p>
+</section>
+
+<section class="card">
+  <h2>9. Changes to this policy</h2>
+  <p>If any material aspect of how the app handles data ever changes, this page will be updated and the &ldquo;last updated&rdquo; date above will be bumped. Continued use after a change constitutes acceptance.</p>
+</section>
+
+<section class="card">
+  <h2>10. Contact</h2>
+  <p>Questions or feedback? Email <a href="mailto:coolapphelpdesk@gmail.com">coolapphelpdesk@gmail.com</a>.</p>
+</section>
+
+<footer>&copy; 2026 TeamCoolApps &middot; Label Printer</footer>
+
+</main>
+</body>
+</html>
